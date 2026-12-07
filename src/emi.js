@@ -1,4 +1,3 @@
-// Pure logic, no React. Like a Java service class: easy to unit test.
 
 // Check the inputs. Returns an object like { amount: 'message' }; empty object = all valid.
 export function validate({ amount, rate, tenure, unit }) {

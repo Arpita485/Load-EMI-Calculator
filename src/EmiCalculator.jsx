@@ -1,8 +1,7 @@
 import React, { useState } from 'react';
 import { calculateEmi, validate } from './emi.js';
-import './styles.css'; // plain CSS file, applied through className below
+import './styles.css'; 
 
-// A component is a function that returns JSX (HTML-like markup).
 export default function EmiCalculator() {
   // STATE: values React remembers between renders.
   // Each call gives [currentValue, setterFunction]. Inputs always give strings.
